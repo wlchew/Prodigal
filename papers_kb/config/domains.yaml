@@ -1,0 +1,168 @@
+# Research domain configuration for paper discovery and organization
+# Each domain defines search terms, key journals, and topic tags
+
+domains:
+  gene_editors:
+    description: "Gene editing technologies including CRISPR, base editors, prime editors"
+    search_terms:
+      - "CRISPR-Cas9"
+      - "CRISPR-Cas12"
+      - "CRISPR-Cas13"
+      - "base editing"
+      - "prime editing"
+      - "adenine base editor"
+      - "cytosine base editor"
+      - "twin prime editing"
+      - "pegRNA"
+      - "guide RNA design"
+      - "PAM recognition"
+      - "off-target effects CRISPR"
+      - "high-fidelity Cas9"
+      - "nickase"
+      - "dead Cas9 dCas9"
+      - "CRISPRi CRISPRa"
+      - "epigenome editing"
+      - "retron editing"
+      - "recombinase"
+      - "transposase gene editing"
+      - "CAST CRISPR-associated transposase"
+    key_journals:
+      - "Nature"
+      - "Science"
+      - "Nature Biotechnology"
+      - "Nature Methods"
+      - "Cell"
+      - "Molecular Cell"
+      - "Nature Chemical Biology"
+      - "Nucleic Acids Research"
+    tags: ["crispr", "base-editing", "prime-editing", "gene-editor", "cas9", "cas12", "cas13"]
+
+  in_vivo_therapeutics:
+    description: "In vivo gene editing for therapeutic applications"
+    search_terms:
+      - "in vivo gene editing"
+      - "in vivo base editing"
+      - "in vivo prime editing"
+      - "lipid nanoparticle gene editing"
+      - "LNP CRISPR delivery"
+      - "AAV CRISPR"
+      - "liver gene editing"
+      - "somatic gene editing"
+      - "gene editing clinical trial"
+      - "CRISPR therapeutics"
+      - "sickle cell gene editing"
+      - "beta-thalassemia gene editing"
+      - "transthyretin amyloidosis editing"
+      - "PCSK9 editing"
+      - "muscle gene editing"
+      - "lung gene editing"
+      - "brain gene editing"
+      - "HSC gene editing"
+    key_journals:
+      - "Nature Medicine"
+      - "New England Journal of Medicine"
+      - "Nature Biotechnology"
+      - "Science Translational Medicine"
+      - "Molecular Therapy"
+      - "The Lancet"
+    tags: ["therapeutics", "in-vivo", "lnp", "aav", "delivery", "clinical"]
+
+  high_throughput_assays:
+    description: "High-throughput functional assays with DNA/RNA"
+    search_terms:
+      - "CRISPR screen"
+      - "high-throughput CRISPR"
+      - "saturation mutagenesis"
+      - "deep mutational scanning"
+      - "MAVE"
+      - "multiplexed assay variant effect"
+      - "CRISPR library"
+      - "pooled screen"
+      - "arrayed screen"
+      - "single-cell CRISPR screen"
+      - "Perturb-seq"
+      - "CROP-seq"
+      - "CRISPR tiling"
+      - "activity-based profiling"
+      - "massively parallel reporter assay"
+      - "MPRA"
+      - "variant effect map"
+    key_journals:
+      - "Nature Methods"
+      - "Nature Biotechnology"
+      - "Genome Biology"
+      - "Nature Genetics"
+      - "Cell Genomics"
+    tags: ["screen", "high-throughput", "mave", "variant-effect", "functional-assay"]
+
+  gene_therapy:
+    description: "Gene therapy vectors, delivery, and clinical applications"
+    search_terms:
+      - "AAV gene therapy"
+      - "lentiviral gene therapy"
+      - "gene replacement therapy"
+      - "gene augmentation"
+      - "capsid engineering"
+      - "AAV tropism"
+      - "non-viral gene delivery"
+      - "mRNA therapeutics"
+      - "ribonucleoprotein delivery"
+      - "ex vivo gene therapy"
+      - "CAR-T gene editing"
+      - "gene therapy immunogenicity"
+      - "gene therapy manufacturing"
+      - "biodistribution gene therapy"
+    key_journals:
+      - "Nature Medicine"
+      - "Molecular Therapy"
+      - "Human Gene Therapy"
+      - "Gene Therapy"
+      - "Nature Reviews Drug Discovery"
+    tags: ["gene-therapy", "aav", "lentivirus", "delivery", "vector"]
+
+  synthetic_biology:
+    description: "Synthetic biology, genetic circuits, and engineered systems"
+    search_terms:
+      - "synthetic biology"
+      - "genetic circuit"
+      - "gene circuit"
+      - "cell-free transcription translation"
+      - "directed evolution"
+      - "protein engineering"
+      - "biosensor design"
+      - "toggle switch genetic"
+      - "riboswitch"
+      - "synthetic promoter"
+      - "codon optimization"
+      - "minimal genome"
+      - "cell engineering"
+      - "orthogonal translation"
+    key_journals:
+      - "Nature Biotechnology"
+      - "ACS Synthetic Biology"
+      - "Cell Systems"
+      - "Nature Chemical Biology"
+      - "Nucleic Acids Research"
+    tags: ["synbio", "circuits", "directed-evolution", "protein-engineering"]
+
+  molecular_biology:
+    description: "Core molecular biology mechanisms and tools"
+    search_terms:
+      - "DNA repair mechanisms"
+      - "homology directed repair"
+      - "non-homologous end joining"
+      - "microhomology-mediated end joining"
+      - "chromatin remodeling"
+      - "epigenetic regulation"
+      - "RNA processing"
+      - "splicing regulation"
+      - "transcription factor"
+      - "enhancer regulation"
+      - "3D genome organization"
+    key_journals:
+      - "Molecular Cell"
+      - "Cell"
+      - "Nature Structural Molecular Biology"
+      - "Genes & Development"
+      - "eLife"
+    tags: ["dna-repair", "chromatin", "transcription", "splicing", "epigenetics"]
