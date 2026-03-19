@@ -1,0 +1,27 @@
+# Research Knowledge Base Configuration
+# Copy to config.yaml and fill in your values.
+# API keys should be set as environment variables (ANTHROPIC_API_KEY or OPENAI_API_KEY).
+
+# Path to your PDF collection (supports ~ expansion)
+papers_dir: "~/Library/Mobile Documents/com~apple~CloudDocs/Documents/Papers Library"
+
+# Where indexes, caches, and manifests are stored
+data_dir: ./data
+
+# LLM configuration (paper-qa uses LiteLLM under the hood)
+llm:
+  model: "claude-sonnet-4-20250514"
+  summary_model: "claude-sonnet-4-20250514"
+
+# Semantic Scholar API (optional key for higher rate limits)
+semantic_scholar:
+  api_key: null
+
+# NUS institutional proxy for accessing paywalled content
+proxy:
+  enabled: true
+  url: "https://libproxy1.nus.edu.sg/login?url="
+
+# Cache settings for API responses
+cache:
+  ttl_hours: 168  # 7 days

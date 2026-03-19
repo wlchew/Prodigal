@@ -1,2 +1,9 @@
 *.o
 prodigal
+
+# Research Knowledge Base
+research_kb/papers/
+research_kb/data/
+research_kb/.venv/
+research_kb/config.yaml
+*.pkl
